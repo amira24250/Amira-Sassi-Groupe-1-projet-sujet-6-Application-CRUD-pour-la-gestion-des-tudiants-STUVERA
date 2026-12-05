@@ -1,5 +1,7 @@
 
-/* STUVERA - Global Styles */
+/* ==========================================
+   STUVERA - GLOBAL STYLES
+========================================== */
 
 * {
     margin: 0;
@@ -7,8 +9,500 @@
     box-sizing: border-box;
 }
 
+[hidden] {
+    display: none !important;
+}
+
 body {
     font-family: Arial, sans-serif;
     background-color: #f5f7f6;
     color: #1f2937;
+}
+
+
+/* ==========================================
+   AUTHENTIFICATION
+========================================== */
+
+.welcome {
+    text-align: center;
+    padding: 30px;
+}
+
+.welcome img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+
+.welcome h1 {
+    color: #234b45;
+    margin: 15px;
+}
+
+.auth-container {
+    background: white;
+    width: 90%;
+    max-width: 450px;
+    margin: 20px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.auth-container h2 {
+    margin-bottom: 10px;
+    color: #234b45;
+}
+
+.auth-container p {
+    margin: 15px 0;
+    color: #666;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 7px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-family: Arial, sans-serif;
+}
+
+
+/* ==========================================
+   BUTTONS
+========================================== */
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 18px;
+    border: none;
+    border-radius: 7px;
+    background: #234b45;
+    color: white;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+button:hover {
+    opacity: 0.85;
+    transform: translateY(-2px);
+}
+
+.secondary {
+    background: #dce9e5;
+    color: #234b45;
+}
+
+a {
+    color: #234b45;
+    text-decoration: none;
+}
+
+
+/* ==========================================
+   DASHBOARD
+========================================== */
+
+#dashboard {
+    display: flex;
+    min-height: 100vh;
+}
+
+
+/* SIDEBAR */
+
+#dashboard aside {
+    width: 240px;
+    min-width: 240px;
+    background: #234b45;
+    color: white;
+    padding: 25px 15px;
+}
+
+aside h2 {
+    margin-bottom: 40px;
+}
+
+aside nav a {
+    display: block;
+    color: white;
+    padding: 15px 5px;
+    border-radius: 7px;
+    transition: 0.3s;
+}
+
+aside nav a:hover {
+    background: #376b60;
+}
+
+
+/* MAIN CONTENT */
+
+#dashboard main {
+    flex: 1;
+    min-width: 0;
+    padding: 30px;
+}
+
+#dashboard header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+
+/* ==========================================
+   STATISTICS
+========================================== */
+
+.stats {
+    display: flex;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.stat-card {
+    background: rgb(227, 222, 199);
+    padding: 25px;
+    border-radius: 12px;
+    flex: 1;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+.stat-card h1 {
+    margin-top: 15px;
+    color: #234b45;
+}
+
+
+/* ==========================================
+   BOUTON GESTION ETUDIANTS
+========================================== */
+
+.btn-students {
+    display: inline-block;
+    width: auto;
+    margin-top: 25px;
+    padding: 13px 25px;
+    background-color: #234b45;
+    color: white;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.btn-students:hover {
+    background-color: #376b60;
+}
+
+
+/* ==========================================
+   PAGE ETUDIANTS
+========================================== */
+
+#students-content h2 {
+    color: #234b45;
+    margin-bottom: 12px;
+}
+
+#student-form {
+    background: white;
+    margin-top: 25px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+#student-form h3 {
+    margin-bottom: 15px;
+    color: #234b45;
+}
+
+.students-table {
+    background: white;
+    margin-top: 30px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+    overflow-x: auto;
+}
+
+.students-table h3 {
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+th,
+td {
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background: #e3dec7;
+    color: #234b45;
+}
+
+td[colspan] {
+    text-align: center;
+    color: #777;
+}
+
+
+/* ==========================================
+   BOUTON MODIFIER
+========================================== */
+
+.btn-edit {
+    background-color: #dce9e5;
+    color: #234b45;
+    width: auto;
+    padding: 9px 15px;
+    margin: 5px;
+}
+
+
+/* ==========================================
+   BOUTON SUPPRIMER
+========================================== */
+
+.btn-delete {
+    background-color: #b22222;
+    color: white;
+    width: auto;
+    padding: 9px 15px;
+    margin: 5px;
+}
+
+
+/* ==========================================
+   RECHERCHE
+========================================== */
+
+.search-container {
+    margin: 20px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+#recherche-etudiant {
+    width: 100%;
+    max-width: 450px;
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+}
+
+#recherche-etudiant:focus {
+    border-color: #2e8b57;
+    box-shadow: 0 0 5px rgba(46, 139, 87, 0.25);
+}
+
+
+/* ==========================================
+   FILTRES
+========================================== */
+
+.filters-container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: end;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.filters-container div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.filters-container label {
+    margin-top: 0;
+}
+
+.filters-container select,
+.sort-container select {
+    width: 220px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background: white;
+    color: #234b45;
+    cursor: pointer;
+}
+
+#reset-filtres {
+    width: auto;
+    margin-top: 0;
+    padding: 10px 15px;
+}
+
+
+/* ==========================================
+   TRI PAR NOM
+========================================== */
+
+.sort-container {
+    margin: 20px 0;
+}
+
+.sort-container label {
+    margin-top: 0;
+}
+
+
+/* ==========================================
+   ANIMATIONS CSS
+========================================== */
+
+.stat-card,
+.students-table,
+#student-form,
+.auth-container {
+    animation: apparition 0.5s ease;
+}
+
+@keyframes apparition {
+
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* ==========================================
+   DARK MODE
+========================================== */
+
+body.dark {
+    background: #172321;
+    color: white;
+}
+
+body.dark .auth-container,
+body.dark .stat-card,
+body.dark .students-table,
+body.dark #student-form {
+    background: #263a35;
+    color: white;
+}
+
+body.dark input,
+body.dark select {
+    background: #172321;
+    color: white;
+    border-color: #536b63;
+}
+
+body.dark #dashboard main {
+    background: #172321;
+}
+
+body.dark #students-content h2,
+body.dark #student-form h3 {
+    color: #5ee0cd;
+}
+
+body.dark th {
+    background: #234b45;
+    color: white;
+}
+
+body.dark td {
+    border-color: #536b63;
+}
+
+body.dark .btn-edit {
+    background: #dce9e5;
+    color: #234b45;
+}
+
+body.dark .students-table h3 {
+    color: white;
+}
+
+body.dark #recherche-etudiant:focus {
+    border-color: #5ee0cd;
+}
+
+body.dark #reset-filtres {
+    background: #376b60;
+}
+
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width: 650px) {
+
+    #dashboard {
+        flex-direction: column;
+    }
+
+    #dashboard aside {
+        width: 100%;
+    }
+
+    .stats {
+        flex-direction: column;
+    }
+
+    #dashboard header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    #dashboard main {
+        padding: 20px;
+    }
+
+    .students-table {
+        padding: 15px;
+    }
+
+    table {
+        min-width: 750px;
+    }
+
+    .filters-container {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .filters-container select,
+    .sort-container select {
+        width: 100%;
+    }
+
+    #reset-filtres {
+        width: 100%;
+    }
+
 }

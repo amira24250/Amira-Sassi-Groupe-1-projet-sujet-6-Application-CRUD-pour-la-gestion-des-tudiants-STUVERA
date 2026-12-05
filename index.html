@@ -1,114 +1,345 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="fr">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>STUVERA - Gestion des étudiants</title>
+    <link rel="stylesheet" href="style.css">
+</head>
 
-    <link rel="stylesheet" href="style.css" />
-  </head>
+<body>
 
-  <body>
-    <center>
-      <h1>Bienvenue sur STUVERA</h1>
-      <p>Système de gestion des étudiants</p>
-    </center>
+    <!-- PAGE D'AUTHENTIFICATION -->
+    <div id="auth-page">
 
-    <img
-      src="logo/Logo de remise des diplômes STUVERA.png"
-      alt="Logo STUVERA"
-    />
+        <header class="welcome">
+            <img src="logo/Logo de remise des diplômes STUVERA.png"
+                 alt="Logo STUVERA">
+            <h1>Bienvenue sur STUVERA</h1>
+            <p>Système de gestion des étudiants</p>
+        </header>
 
-    <h3>Bienvenue dans STUVERA !</h3>
-    <p>Vous n'avez pas de compte ?</p>
-    <a href="#" id="creer-compte">Créer un compte</a>
+        <div class="auth-container">
 
-    <p>Vous avez déjà un compte ?</p>
-    <a href="#" id="connexion">Se connecter</a>
+            <!-- ACCUEIL -->
+            <div id="auth-home">
+                <h2>Bienvenue dans STUVERA !</h2>
+                <p>Gérez vos étudiants facilement.</p>
 
-    <fieldset id="form-connexion" hidden>
-      <h4>Connexion</h4>
-      <h5>Connectez-vous à votre espace administrateur</h5>
+                <button id="show-inscription">Créer un compte</button>
 
-      <legend>Vos coordonnées</legend>
+                <button id="show-connexion" class="secondary">
+                    Se connecter
+                </button>
+            </div>
 
-      <label for="email">E-mail</label>
-      <input type="email" id="email" name="email" />
+            <!-- INSCRIPTION -->
+            <form id="form-inscription" hidden>
 
-      <br />
+                <h2>Créer un compte</h2>
+                <p>Créez votre espace administrateur.</p>
 
-      <label for="mot-de-passe">Mot de passe</label>
-      <input type="password" id="mot-de-passe" name="mot-de-passe" />
-    </fieldset>
-    <fieldset id="form-inscription" hidden>
-      <legend>Créer un compte</legend>
+                <label for="nom">Nom</label>
+                <input type="text" id="nom" required>
 
-      <label for="nom">Nom</label>
-      <input type="text" id="nom" name="nom" required />
+                <label for="prenom">Prénom</label>
+                <input type="text" id="prenom" required>
 
-      <br />
+                <label for="email-inscription">E-mail</label>
+                <input type="email" id="email-inscription" required>
 
-      <label for="prenom">Prénom</label>
-      <input type="text" id="prenom" name="prenom" required />
+                <label for="password-inscription">Mot de passe</label>
+                <input type="password" id="password-inscription"
+                       minlength="6" required>
 
-      <br />
+                <label for="confirmation">Confirmer le mot de passe</label>
+                <input type="password" id="confirmation" required>
 
-      <label for="email-inscription">E-mail</label>
-      <input
-        type="email"
-        id="email-inscription"
-        name="email-inscription"
-        required
-      />
+                <button type="submit">Créer mon compte</button>
 
-      <br />
+                <p>
+                    Vous avez déjà un compte ?
+                    <a href="#" id="go-connexion">Se connecter</a>
+                </p>
 
-      <label for="mot-de-passe-inscription">Mot de passe</label>
-      <input
-        type="password"
-        id="mot-de-passe-inscription"
-        name="mot-de-passe-inscription"
-        required
-      />
+                <a href="#" id="back-home">Retour</a>
 
-      <br />
+            </form>
 
-      <label for="confirmation-mot-de-passe">Confirmer le mot de passe</label>
-      <input
-        type="password"
-        id="confirmation-mot-de-passe"
-        name="confirmation-mot-de-passe"
-        required
-      />
+            <!-- CONNEXION -->
+            <form id="form-connexion" hidden>
 
-      <br />
+                <h2>Connexion</h2>
+                <p>Connectez-vous à votre espace administrateur.</p>
 
-      <button type="submit">Créer mon compte</button>
-    </fieldset>
-    <aside>
-      <nav>
-        <h2>STUVERA</h2>
-        <a href="#">▦ Tableau de bord</a>
-        <a href="#">♙>Étudiants</a>
-        <a href="#">⚙ Paramètres</a>
-      </nav>
-    </aside>
-    <main>
-      <header>
-        <h2>▦ Tableau de bord</h2>
-      </header>
-      <section>
-        <h3>Bienvenue !</h3>
-        <p>Gérez vos étudiants facilement.</p>
-        <h2>Actifs</h2>
-        <h2>Total étudiants</h2>
-      </section>
-    </main>
+                <label for="email">E-mail</label>
+                <input type="email" id="email" required>
+
+                <label for="mot-de-passe">Mot de passe</label>
+                <input type="password" id="mot-de-passe" required>
+
+                <button type="submit">Se connecter</button>
+
+                <p>
+                    Vous n'avez pas de compte ?
+                    <a href="#" id="go-inscription">Créer un compte</a>
+                </p>
+
+                <a href="#" id="back-home-2">Retour</a>
+
+            </form>
+
+        </div>
+    </div>
+
+
+    <!-- DASHBOARD -->
+    <div id="dashboard" hidden>
+
+        <!-- SIDEBAR -->
+        <aside>
+
+            <h2>STUVERA</h2>
+
+            <nav>
+
+                <a href="#" id="dashboard-link">
+                    ▦ Tableau de bord
+                </a>
+
+                <a href="#" id="students-link">
+                    ♙ Étudiants
+                </a>
+
+                <a href="#">
+                    ⚙ Paramètres
+                </a>
+
+            </nav>
+
+            <button id="logout">Déconnexion</button>
+
+        </aside>
+
+
+        <!-- CONTENU PRINCIPAL -->
+        <main>
+
+            <header>
+
+                <h2>Tableau de bord</h2>
+
+                <button id="dark-mode">
+                    🌙 Mode sombre
+                </button>
+
+            </header>
+
+
+            <!-- ACCUEIL DASHBOARD -->
+            <section id="dashboard-home">
+
+                <h3 id="welcome-user">Bienvenue !</h3>
+
+                <p>Gérez vos étudiants facilement avec STUVERA.</p>
+
+                <div class="stats">
+
+                    <div class="stat-card">
+                        <h3>Total étudiants</h3>
+                        <h1 id="total-etudiants">0</h1>
+                    </div>
+
+                    <div class="stat-card">
+                        <h3>Résultats affichés</h3>
+                        <h1 id="etudiants-actifs">0</h1>
+                    </div>
+
+                </div>
+
+                <button id="manage-students" class="btn-students">
+                    Gérer les étudiants
+                </button>
+
+            </section>
+
+
+            <!-- PAGE GESTION DES ETUDIANTS -->
+            <section id="students-content" hidden>
+
+                <h2>Gestion des étudiants</h2>
+
+                <p>Consultez et gérez la liste des étudiants.</p>
+
+                <button type="button" id="add-student"
+                        class="btn-students">
+                    + Ajouter un étudiant
+                </button>
+
+
+                <!-- FORMULAIRE AJOUT / MODIFICATION -->
+                <form id="student-form" hidden>
+
+                    <h3>Informations de l'étudiant</h3>
+
+                    <label for="student-nom">Nom</label>
+                    <input type="text" id="student-nom" required>
+
+                    <label for="student-prenom">Prénom</label>
+                    <input type="text" id="student-prenom" required>
+
+                    <label for="student-email">E-mail</label>
+                    <input type="email" id="student-email" required>
+
+                    <label for="student-specialite">Spécialité</label>
+                    <input type="text" id="student-specialite" required>
+
+                    <label for="student-annee">Année d'inscription</label>
+                    <input type="number" id="student-annee"
+                           min="2000" max="2099" required>
+
+                    <label for="student-cin">CIN</label>
+                    <input type="text" id="student-cin"
+                           maxlength="8"
+                           pattern="[0-9]{8}"
+                           placeholder="8 chiffres"
+                           required>
+
+                    <button type="submit" id="student-submit">
+                        Enregistrer
+                    </button>
+
+                    <button type="button" id="cancel-student"
+                            class="secondary">
+                        Annuler
+                    </button>
+
+                </form>
+
+
+                <!-- TABLEAU DES ETUDIANTS -->
+                <div class="students-table">
+
+                    <h3>Liste des étudiants</h3>
+
+                    <!-- RECHERCHE -->
+                    <div class="search-container">
+
+                        <label for="recherche-etudiant">
+                            Rechercher un étudiant :
+                        </label>
+
+                        <input
+                            type="search"
+                            id="recherche-etudiant"
+                            placeholder="Nom, prénom, CIN, matricule ou e-mail..."
+                        >
+
+                    </div>
+
+
+                    <!-- FILTRES -->
+                    <div class="filters-container">
+
+                        <div>
+
+                            <label for="filtre-specialite">
+                                Filtrer par spécialité :
+                            </label>
+
+                            <select id="filtre-specialite">
+                                <option value="">
+                                    Toutes les spécialités
+                                </option>
+                            </select>
+
+                        </div>
+
+                        <div>
+
+                            <label for="filtre-annee">
+                                Filtrer par année :
+                            </label>
+
+                            <select id="filtre-annee">
+                                <option value="">
+                                    Toutes les années
+                                </option>
+                            </select>
+
+                        </div>
+
+                        <button type="button" id="reset-filtres">
+                            Réinitialiser les filtres
+                        </button>
+
+                    </div>
+
+
+                    <!-- TRI PAR NOM -->
+                    <div class="sort-container">
+
+                        <label for="tri-nom">
+                            Trier par nom :
+                        </label>
+
+                        <select id="tri-nom">
+
+                            <option value="asc">
+                                Nom (A → Z)
+                            </option>
+
+                            <option value="desc">
+                                Nom (Z → A)
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- TABLEAU -->
+                    <table>
+
+                        <thead>
+
+                            <tr>
+                                <th>Matricule</th>
+                                <th>Nom</th>
+                                <th>Prénom</th>
+                                <th>E-mail</th>
+                                <th>Spécialité</th>
+                                <th>Année d'inscription</th>
+                                <th>CIN</th>
+                                <th>Actions</th>
+                            </tr>
+
+                        </thead>
+
+                        <tbody id="students-list">
+
+                            <tr>
+                                <td colspan="8">
+                                    Aucun étudiant enregistré.
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
     <script src="script.js"></script>
+
 </body>
-</html>
-
-    <script src="script.js"></script>
-  </body>
 </html>
