@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>STUVERA - Gestion des étudiants</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <center>
+      <h1>Bienvenue sur STUVERA</h1>
+      <p>Système de gestion des étudiants</p>
+    </center>
+
+    <img
+      src="logo/Logo de remise des diplômes STUVERA.png"
+      alt="Logo STUVERA"
+    />
+
+    <h3>Bienvenue dans STUVERA !</h3>
+    <p>Vous n'avez pas de compte ?</p>
+    <a href="#" id="creer-compte">Créer un compte</a>
+
+    <p>Vous avez déjà un compte ?</p>
+    <a href="#" id="connexion">Se connecter</a>
+
+    <fieldset id="form-connexion" hidden>
+      <h4>Connexion</h4>
+      <h5>Connectez-vous à votre espace administrateur</h5>
+
+      <legend>Vos coordonnées</legend>
+
+      <label for="email">E-mail</label>
+      <input type="email" id="email" name="email" />
+
+      <br />
+
+      <label for="mot-de-passe">Mot de passe</label>
+      <input type="password" id="mot-de-passe" name="mot-de-passe" />
+    </fieldset>
+    <fieldset id="form-inscription" hidden>
+      <legend>Créer un compte</legend>
+
+      <label for="nom">Nom</label>
+      <input type="text" id="nom" name="nom" required />
+
+      <br />
+
+      <label for="prenom">Prénom</label>
+      <input type="text" id="prenom" name="prenom" required />
+
+      <br />
+
+      <label for="email-inscription">E-mail</label>
+      <input
+        type="email"
+        id="email-inscription"
+        name="email-inscription"
+        required
+      />
+
+      <br />
+
+      <label for="mot-de-passe-inscription">Mot de passe</label>
+      <input
+        type="password"
+        id="mot-de-passe-inscription"
+        name="mot-de-passe-inscription"
+        required
+      />
+
+      <br />
+
+      <label for="confirmation-mot-de-passe">Confirmer le mot de passe</label>
+      <input
+        type="password"
+        id="confirmation-mot-de-passe"
+        name="confirmation-mot-de-passe"
+        required
+      />
+
+      <br />
+
+      <button type="submit">Créer mon compte</button>
+    </fieldset>
+    <aside>
+      <nav>
+        <h2>STUVERA</h2>
+        <a href="#">▦ Tableau de bord</a>
+        <a href="#">♙>Étudiants</a>
+        <a href="#">⚙ Paramètres</a>
+      </nav>
+    </aside>
+    <main>
+      <header>
+        <h2>▦ Tableau de bord</h2>
+      </header>
+      <section>
+        <h3>Bienvenue !</h3>
+        <p>Gérez vos étudiants facilement.</p>
+        <h2>Actifs</h2>
+        <h2>Total étudiants</h2>
+      </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
+
+    <script src="script.js"></script>
+  </body>
+</html>
