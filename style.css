@@ -506,3 +506,16 @@ body.dark #reset-filtres {
     }
 
 }
+#dark-mode {
+    width: auto;
+    min-width: 150px;
+}
+/*logo stuvera */
+.sidebar-logo {
+    display: block;
+    width: 130px;
+    height: 130px;
+    object-fit: contain;
+    margin: -25px auto 30px;
+    transform: translateX(-35px);
+}
