@@ -104,7 +104,6 @@
 
             <h2>STUVERA</h2>
 
-            <!-- LOGO STUVERA -->
             <img src="logo/Capture d'écran 2026-12-06 120044.png"
                  alt="Logo STUVERA"
                  class="sidebar-logo">
@@ -145,25 +144,27 @@
 
                 <div class="welcome-banner">
 
-    <div class="welcome-banner-content">
+                    <div class="welcome-banner-content">
 
-        <span class="welcome-label">ESPACE ADMINISTRATEUR</span>
+                        <span class="welcome-label">
+                            ESPACE ADMINISTRATEUR
+                        </span>
 
-        <h3 id="welcome-user">Bienvenue !</h3>
+                        <h3 id="welcome-user">Bienvenue !</h3>
 
-        <p>
-            Gérez vos étudiants facilement avec STUVERA.
-            Votre espace de gestion est prêt.
-        </p>
+                        <p>
+                            Gérez vos étudiants facilement avec STUVERA.
+                            Votre espace de gestion est prêt.
+                        </p>
 
-    </div>
+                    </div>
 
-    <div class="welcome-icon">
-    <img src="logo/Logo de remise des diplômes STUVERA.png"
-         alt="Logo STUVERA">
-</div>
+                    <div class="welcome-icon">
+                        <img src="logo/Logo de remise des diplômes STUVERA.png"
+                             alt="Logo STUVERA">
+                    </div>
 
-</div>
+                </div>
 
                 <div class="stats">
 
@@ -216,6 +217,16 @@
                     <label for="student-specialite">Spécialité</label>
                     <input type="text" id="student-specialite" required>
 
+                    <label for="student-niveau">Niveau</label>
+                    <select id="student-niveau" required>
+                        <option value="">Choisir le niveau</option>
+                        <option value="1ère année">1ère année</option>
+                        <option value="2ème année">2ème année</option>
+                        <option value="3ème année">3ème année</option>
+                        <option value="1ère année mastère ">1ère année mastère</option>
+                        <option value="2éme année mastère ">2éme année mastère </option>
+                    </select>
+
                     <label for="student-annee">Année d'inscription</label>
                     <input type="number" id="student-annee"
                            min="2000" max="2099" required>
@@ -254,7 +265,7 @@
                         <input
                             type="search"
                             id="recherche-etudiant"
-                            placeholder="Nom, prénom, CIN, matricule ou e-mail..."
+                            placeholder="Nom, prénom, CIN, matricule, niveau ou e-mail..."
                         >
 
                     </div>
@@ -331,6 +342,7 @@
                                 <th>Prénom</th>
                                 <th>E-mail</th>
                                 <th>Spécialité</th>
+                                <th>Niveau</th>
                                 <th>Année d'inscription</th>
                                 <th>CIN</th>
                                 <th>Actions</th>
@@ -341,7 +353,7 @@
                         <tbody id="students-list">
 
                             <tr>
-                                <td colspan="8">
+                                <td colspan="9">
                                     Aucun étudiant enregistré.
                                 </td>
                             </tr>
@@ -357,7 +369,6 @@
         </main>
 
     </div>
-    
 
 
     <script src="script.js"></script>

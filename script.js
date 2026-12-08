@@ -26,6 +26,8 @@ const cancelStudentButton = document.getElementById("cancel-student");
 const studentSubmit = document.getElementById("student-submit");
 const studentsList = document.getElementById("students-list");
 
+const studentNiveau = document.getElementById("student-niveau");
+
 const rechercheInput = document.getElementById("recherche-etudiant");
 
 const filtreSpecialite = document.getElementById("filtre-specialite");
@@ -35,7 +37,6 @@ const resetFiltres = document.getElementById("reset-filtres");
 const triNom = document.getElementById("tri-nom");
 
 let termeRecherche = "";
-
 
 
 // ==========================================
@@ -216,7 +217,6 @@ formInscription.addEventListener("submit", function(event) {
 
 
     alert("Compte créé avec succès !");
-
 
     formInscription.reset();
 
@@ -492,6 +492,8 @@ studentForm.addEventListener("submit", function(event) {
     const specialite =
         document.getElementById("student-specialite").value.trim();
 
+    const niveau = studentNiveau.value;
+
     const annee =
         document.getElementById("student-annee").value;
 
@@ -500,7 +502,6 @@ studentForm.addEventListener("submit", function(event) {
 
 
     // VÉRIFIER SI LE CIN EXISTE DÉJÀ
-    // On exclut l'étudiant en cours de modification.
 
     const cinExiste = etudiants.some(function(etudiant, index) {
 
@@ -540,6 +541,7 @@ studentForm.addEventListener("submit", function(event) {
             prenom: prenom,
             email: email,
             specialite: specialite,
+            niveau: niveau,
             annee: annee,
             cin: cin
 
@@ -564,6 +566,7 @@ studentForm.addEventListener("submit", function(event) {
             prenom: prenom,
             email: email,
             specialite: specialite,
+            niveau: niveau,
             annee: annee,
             cin: cin
 
@@ -639,6 +642,9 @@ function modifierEtudiant(index) {
     document.getElementById("student-specialite").value =
         etudiant.specialite;
 
+    document.getElementById("student-niveau").value =
+        etudiant.niveau || "";
+
     document.getElementById("student-annee").value =
         etudiant.annee;
 
@@ -700,9 +706,6 @@ function supprimerEtudiant(index) {
 // ==========================================
 
 triNom.addEventListener("change", function() {
-
-    // On actualise seulement l'affichage.
-    // La liste originale n'est pas modifiée.
 
     afficherEtudiantsTableau();
 
@@ -843,7 +846,8 @@ function afficherEtudiantsTableau() {
                 etudiant.prenom,
                 etudiant.cin,
                 etudiant.matricule,
-                etudiant.email
+                etudiant.email,
+                etudiant.niveau || ""
 
             ];
 
@@ -916,7 +920,7 @@ function afficherEtudiantsTableau() {
 
         const cellule = document.createElement("td");
 
-        cellule.colSpan = 8;
+        cellule.colSpan = 9;
 
 
         if (etudiants.length === 0) {
@@ -954,6 +958,7 @@ function afficherEtudiantsTableau() {
                 etudiant.prenom,
                 etudiant.email,
                 etudiant.specialite,
+                etudiant.niveau || "",
                 etudiant.annee,
                 etudiant.cin
 

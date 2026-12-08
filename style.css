@@ -488,7 +488,7 @@ body.dark #reset-filtres {
     }
 
     table {
-        min-width: 750px;
+        min-width: 850px;
     }
 
     .filters-container {
@@ -506,11 +506,22 @@ body.dark #reset-filtres {
     }
 
 }
+
+
+/* ==========================================
+   DARK MODE BUTTON
+========================================== */
+
 #dark-mode {
     width: auto;
     min-width: 150px;
 }
-/*logo stuvera */
+
+
+/* ==========================================
+   LOGO SIDEBAR
+========================================== */
+
 .sidebar-logo {
     display: block;
     width: 130px;
@@ -519,6 +530,8 @@ body.dark #reset-filtres {
     margin: -25px auto 30px;
     transform: translateX(-35px);
 }
+
+
 /* ==========================================
    DASHBOARD - WELCOME BANNER
 ========================================== */
@@ -574,7 +587,15 @@ body.dark #reset-filtres {
     font-size: 65px;
 }
 
-/* DARK MODE */
+.welcome-icon img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    border-radius: 30px;
+}
+
+
+/* DARK MODE - WELCOME BANNER */
 
 body.dark .welcome-banner {
     background: linear-gradient(
@@ -596,7 +617,8 @@ body.dark .welcome-label {
     color: #d2b8f5;
 }
 
-/* RESPONSIVE */
+
+/* RESPONSIVE - WELCOME BANNER */
 
 @media (max-width: 650px) {
 
@@ -612,10 +634,28 @@ body.dark .welcome-label {
         font-size: 40px;
     }
 
+    .welcome-icon img {
+        width: 85px;
+        height: 85px;
+    }
+
 }
-.welcome-icon img {
-    width: 120px;
-    height: 120px;
-    object-fit: contain;
-    border-radius: 30px;
+
+
+/* ==========================================
+   NIVEAU - FORMULAIRE
+========================================== */
+
+#student-form select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-family: Arial, sans-serif;
+}
+
+body.dark #student-form select {
+    background: #172321;
+    color: white;
+    border-color: #536b63;
 }
