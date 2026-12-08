@@ -37,6 +37,7 @@ const triNom = document.getElementById("tri-nom");
 let termeRecherche = "";
 
 
+
 // ==========================================
 // COMPTES ENREGISTRÉS
 // ==========================================

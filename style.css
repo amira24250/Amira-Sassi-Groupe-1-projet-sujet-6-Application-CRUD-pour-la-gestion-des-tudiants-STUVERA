@@ -519,3 +519,103 @@ body.dark #reset-filtres {
     margin: -25px auto 30px;
     transform: translateX(-35px);
 }
+/* ==========================================
+   DASHBOARD - WELCOME BANNER
+========================================== */
+
+.welcome-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    padding: 30px;
+    margin-bottom: 30px;
+
+    border-radius: 16px;
+
+    background: linear-gradient(
+        120deg,
+        #e8eef8,
+        #f4eafa
+    );
+
+    overflow: hidden;
+}
+
+.welcome-banner-content {
+    flex: 1;
+}
+
+.welcome-label {
+    display: inline-block;
+
+    margin-bottom: 12px;
+
+    color: #66518b;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.welcome-banner h3 {
+    margin: 0 0 12px;
+    font-size: 25px;
+    color: #29364d;
+}
+
+.welcome-banner p {
+    margin: 0;
+    color: #596579;
+    line-height: 1.6;
+}
+
+.welcome-icon {
+    font-size: 65px;
+}
+
+/* DARK MODE */
+
+body.dark .welcome-banner {
+    background: linear-gradient(
+        120deg,
+        #28364d,
+        #3b304d
+    );
+}
+
+body.dark .welcome-banner h3 {
+    color: #ffffff;
+}
+
+body.dark .welcome-banner p {
+    color: #d0d5df;
+}
+
+body.dark .welcome-label {
+    color: #d2b8f5;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 650px) {
+
+    .welcome-banner {
+        padding: 22px;
+    }
+
+    .welcome-banner h3 {
+        font-size: 20px;
+    }
+
+    .welcome-icon {
+        font-size: 40px;
+    }
+
+}
+.welcome-icon img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    border-radius: 30px;
+}
